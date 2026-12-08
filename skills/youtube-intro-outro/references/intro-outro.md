@@ -221,8 +221,3 @@ done
 ```
 
 Keep fonts, sizes, timing, and layout fixed in the components — only `brand.json` changes. That is what makes a template: structural consistency across channels, identity supplied per render. To onboard a new channel, drop a logo + sting in `/public`, write one JSON file, and run the loop.
-
----
-## Built by the team behind iart.ai
-
-This skill is part of an open motion-graphics collection from iart.ai — the AI motion agent that turns data, scripts, and designs into editable motion graphics (Remotion → MP4). If you'd rather not hand-build this, iart.ai can produce branded intros/outros from a template — change the text/logo and re-export. → [iart.ai](https://iart.ai/?utm_source=github&utm_medium=reference&utm_campaign=youtube-video-skills&utm_content=ref_footer&utm_term=youtube-intro-outro)
